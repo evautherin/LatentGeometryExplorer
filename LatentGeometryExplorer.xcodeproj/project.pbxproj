@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4C4A90012C50000100000001 /* App/LatentGeometryExplorerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90112C50000100000001 /* App/LatentGeometryExplorerApp.swift */; };
+		4C4A90022C50000100000001 /* Sources/LatentGeometryExplorer/Domain/Concept.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90122C50000100000001 /* Sources/LatentGeometryExplorer/Domain/Concept.swift */; };
+		4C4A90032C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentDifference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90132C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentDifference.swift */; };
+		4C4A90042C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90142C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift */; };
+		4C4A90052C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90152C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift */; };
+		4C4A90062C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90162C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift */; };
+		4C4A90072C50000100000001 /* Sources/LatentGeometryExplorer/Domain/SemanticPair.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90172C50000100000001 /* Sources/LatentGeometryExplorer/Domain/SemanticPair.swift */; };
+		4C4A90082C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90182C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift */; };
+		4C4A90092C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90192C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift */; };
+		4C4A900A2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901A2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift */; };
+		4C4A900B2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901B2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift */; };
+		4C4A900C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/CandidateListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/CandidateListView.swift */; };
+		4C4A900D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/DifferenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/DifferenceView.swift */; };
+		4C4A900E2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901E2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift */; };
+		4C4A900F2C50000100000001 /* Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A901F2C50000100000001 /* Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift */; };
+		4C4A90902C50000100000001 /* AppTests/LatentGeometryExplorerAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90912C50000100000001 /* AppTests/LatentGeometryExplorerAppTests.swift */; };
+		4C4A909C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A909D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift */; };
+		4C4A90A22C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4A90A32C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4C4A90922C50000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4C4A90602C50000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C4A90402C50000100000001;
+			remoteInfo = LatentGeometryExplorer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4C4A90112C50000100000001 /* App/LatentGeometryExplorerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/LatentGeometryExplorerApp.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90122C50000100000001 /* Sources/LatentGeometryExplorer/Domain/Concept.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/Concept.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90132C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentDifference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/LatentDifference.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90142C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90152C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90162C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90172C50000100000001 /* Sources/LatentGeometryExplorer/Domain/SemanticPair.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Domain/SemanticPair.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90182C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90192C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901A2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901B2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/CandidateListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/UI/CandidateListView.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/DifferenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/UI/DifferenceView.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901E2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift; sourceTree = SOURCE_ROOT; };
+		4C4A901F2C50000100000001 /* Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90212C50000100000001 /* LatentGeometryExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LatentGeometryExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C4A90232C50000100000001 /* LatentGeometryExplorerAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LatentGeometryExplorerAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C4A90912C50000100000001 /* AppTests/LatentGeometryExplorerAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests/LatentGeometryExplorerAppTests.swift; sourceTree = SOURCE_ROOT; };
+		4C4A909D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift; sourceTree = SOURCE_ROOT; };
+		4C4A90A32C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4C4A90222C50000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C4A90932C50000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4C4A90302C50000100000001 = {
+			isa = PBXGroup;
+			children = (
+				4C4A90312C50000100000001 /* App */,
+				4C4A90962C50000100000001 /* AppTests */,
+				4C4A90322C50000100000001 /* Domain */,
+				4C4A90332C50000100000001 /* Engine */,
+				4C4A90342C50000100000001 /* UI */,
+				4C4A90352C50000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4C4A90312C50000100000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A90112C50000100000001 /* App/LatentGeometryExplorerApp.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		4C4A90322C50000100000001 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A90122C50000100000001 /* Sources/LatentGeometryExplorer/Domain/Concept.swift */,
+				4C4A90132C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentDifference.swift */,
+				4C4A90142C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift */,
+				4C4A90152C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift */,
+				4C4A90162C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift */,
+				4C4A90172C50000100000001 /* Sources/LatentGeometryExplorer/Domain/SemanticPair.swift */,
+			);
+			name = Domain;
+			sourceTree = "<group>";
+		};
+		4C4A90332C50000100000001 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A90182C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift */,
+				4C4A90A32C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift */,
+				4C4A90192C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift */,
+				4C4A901A2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift */,
+				4C4A901B2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift */,
+			);
+			name = Engine;
+			sourceTree = "<group>";
+		};
+		4C4A90342C50000100000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A901C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/CandidateListView.swift */,
+				4C4A901D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/DifferenceView.swift */,
+				4C4A901E2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift */,
+				4C4A909D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift */,
+				4C4A901F2C50000100000001 /* Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift */,
+			);
+			name = UI;
+			sourceTree = "<group>";
+		};
+		4C4A90352C50000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A90212C50000100000001 /* LatentGeometryExplorer.app */,
+				4C4A90232C50000100000001 /* LatentGeometryExplorerAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4C4A90962C50000100000001 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				4C4A90912C50000100000001 /* AppTests/LatentGeometryExplorerAppTests.swift */,
+			);
+			name = AppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C4A90402C50000100000001 /* LatentGeometryExplorer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C4A90502C50000100000001 /* Build configuration list for PBXNativeTarget "LatentGeometryExplorer" */;
+			buildPhases = (
+				4C4A90412C50000100000001 /* Sources */,
+				4C4A90222C50000100000001 /* Frameworks */,
+				4C4A90422C50000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LatentGeometryExplorer;
+			productName = LatentGeometryExplorer;
+			productReference = 4C4A90212C50000100000001 /* LatentGeometryExplorer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4C4A90972C50000100000001 /* LatentGeometryExplorerAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C4A909B2C50000100000001 /* Build configuration list for PBXNativeTarget "LatentGeometryExplorerAppTests" */;
+			buildPhases = (
+				4C4A90942C50000100000001 /* Sources */,
+				4C4A90932C50000100000001 /* Frameworks */,
+				4C4A90952C50000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C4A90982C50000100000001 /* PBXTargetDependency */,
+			);
+			name = LatentGeometryExplorerAppTests;
+			productName = LatentGeometryExplorerAppTests;
+			productReference = 4C4A90232C50000100000001 /* LatentGeometryExplorerAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4C4A90602C50000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					4C4A90402C50000100000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					4C4A90972C50000100000001 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 4C4A90402C50000100000001;
+					};
+				};
+			};
+			buildConfigurationList = 4C4A90702C50000100000001 /* Build configuration list for PBXProject "LatentGeometryExplorer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4C4A90302C50000100000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4C4A90352C50000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4C4A90402C50000100000001 /* LatentGeometryExplorer */,
+				4C4A90972C50000100000001 /* LatentGeometryExplorerAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C4A90422C50000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C4A90952C50000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4C4A90412C50000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C4A90012C50000100000001 /* App/LatentGeometryExplorerApp.swift in Sources */,
+				4C4A90022C50000100000001 /* Sources/LatentGeometryExplorer/Domain/Concept.swift in Sources */,
+				4C4A90032C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentDifference.swift in Sources */,
+				4C4A90042C50000100000001 /* Sources/LatentGeometryExplorer/Domain/LatentGeometryResult.swift in Sources */,
+				4C4A90052C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCandidate.swift in Sources */,
+				4C4A90062C50000100000001 /* Sources/LatentGeometryExplorer/Domain/ProjectionCritique.swift in Sources */,
+				4C4A90072C50000100000001 /* Sources/LatentGeometryExplorer/Domain/SemanticPair.swift in Sources */,
+				4C4A90082C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryEngine.swift in Sources */,
+				4C4A90A22C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryModelProvider.swift in Sources */,
+				4C4A90092C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryMode.swift in Sources */,
+				4C4A900A2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryOrchestrator.swift in Sources */,
+				4C4A900B2C50000100000001 /* Sources/LatentGeometryExplorer/Engine/LatentGeometryProfile.swift in Sources */,
+				4C4A900C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/CandidateListView.swift in Sources */,
+				4C4A900D2C50000100000001 /* Sources/LatentGeometryExplorer/UI/DifferenceView.swift in Sources */,
+				4C4A900E2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerView.swift in Sources */,
+				4C4A909C2C50000100000001 /* Sources/LatentGeometryExplorer/UI/LatentGeometryExplorerViewModel.swift in Sources */,
+				4C4A900F2C50000100000001 /* Sources/LatentGeometryExplorer/UI/ResultSummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C4A90942C50000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C4A90902C50000100000001 /* AppTests/LatentGeometryExplorerAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C4A90982C50000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C4A90402C50000100000001 /* LatentGeometryExplorer */;
+			targetProxy = 4C4A90922C50000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4C4A90802C50000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4C4A90812C50000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		4C4A90822C50000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z98NUU2B3L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Latent Geometry Explorer";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.murmurations.LatentGeometryExplorer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Debug;
+		};
+		4C4A90832C50000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z98NUU2B3L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Latent Geometry Explorer";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.murmurations.LatentGeometryExplorer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Release;
+		};
+		4C4A90992C50000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LatentGeometryExplorerAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatentGeometryExplorer.app/Contents/MacOS/LatentGeometryExplorer";
+			};
+			name = Debug;
+		};
+		4C4A909A2C50000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.LatentGeometryExplorerAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.2;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatentGeometryExplorer.app/Contents/MacOS/LatentGeometryExplorer";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4C4A90502C50000100000001 /* Build configuration list for PBXNativeTarget "LatentGeometryExplorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C4A90822C50000100000001 /* Debug */,
+				4C4A90832C50000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C4A90702C50000100000001 /* Build configuration list for PBXProject "LatentGeometryExplorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C4A90802C50000100000001 /* Debug */,
+				4C4A90812C50000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C4A909B2C50000100000001 /* Build configuration list for PBXNativeTarget "LatentGeometryExplorerAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C4A90992C50000100000001 /* Debug */,
+				4C4A909A2C50000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4C4A90602C50000100000001 /* Project object */;
+}
